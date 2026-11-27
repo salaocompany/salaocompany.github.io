@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salão Company · Cothy Nunes</title>
+<meta name="description" content="Salão Company – cabeleireiro e barbeiro Cothy Nunes. Há 30 anos no Salgado Filho, Belo Horizonte. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Pinyon+Script&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--c:#f3ece0;--k:#141414;--r:#b3261e;--n:#1d2b4f;--muted:#a89f90}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--k);color:var(--c);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.pole{height:14px;background:repeating-linear-gradient(-45deg,var(--r) 0 14px,var(--c) 14px 24px,var(--n) 24px 38px,var(--c) 38px 48px)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Oswald;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:1.05rem;padding:16px 28px;border-radius:999px;transition:transform .15s,box-shadow .15s,background .15s}
+.btn svg{width:22px;height:22px}
+.btn-r{background:var(--r);color:var(--c);box-shadow:0 8px 24px rgba(179,38,30,.35)}
+.btn-r:hover{transform:translateY(-2px);background:#c92e25}
+.btn-o{border:2px solid var(--c);color:var(--c)}
+.btn-o:hover{background:var(--c);color:var(--k)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(20,20,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid #2a2a2a}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:46px;height:46px}
+.brand b{font-family:Oswald;font-weight:700;letter-spacing:.14em;font-size:1rem}
+header .btn{padding:10px 18px;font-size:.9rem}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:70px 0 90px;text-align:center;background:radial-gradient(ellipse at 50% 30%,#262422 0%,var(--k) 70%)}
+.hero:before,.hero:after{content:"";position:absolute;width:120px;height:900px;background:repeating-linear-gradient(0deg,var(--r) 0 22px,var(--c) 22px 36px,var(--n) 36px 58px,var(--c) 58px 72px);opacity:.9;transform:rotate(45deg)}
+.hero:before{top:-460px;right:-60px} .hero:after{bottom:-620px;left:-120px}
+.hero .logo{width:min(330px,72vw);margin:0 auto 34px;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6));position:relative;z-index:1}
+.kicker{font-family:Oswald;letter-spacing:.35em;color:var(--muted);font-size:.95rem;text-transform:uppercase}
+.hero h1{font-family:Anton;font-weight:400;font-size:clamp(3rem,11vw,6.2rem);line-height:.95;letter-spacing:.02em;margin:14px 0 6px;position:relative;z-index:1}
+.script{font-family:'Pinyon Script';color:var(--r);font-size:clamp(2.4rem,8vw,4rem);line-height:1;display:block;transform:rotate(-4deg);margin-bottom:26px}
+.hero p.lead{max-width:560px;margin:0 auto 34px;color:#d9d1c3;font-size:1.08rem;position:relative;z-index:1}
+.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+/* stats */
+.stats{background:var(--c);color:var(--k)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding-top:34px;padding-bottom:34px;gap:10px}
+.stats b{display:block;font-family:Anton;font-weight:400;font-size:clamp(2rem,6vw,3rem);line-height:1;color:var(--r)}
+.stats span{font-family:Oswald;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem}
+/* sections */
+section{padding:90px 0}
+.light{background:var(--c);color:var(--k)}
+.title{text-align:center;margin-bottom:48px}
+.title .script{margin-bottom:0;font-size:clamp(2rem,6vw,3rem)}
+.title h2{font-family:'Playfair Display';font-weight:900;font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.05;text-transform:uppercase}
+.title p{max-width:600px;margin:14px auto 0;color:#8a8275}
+.dark .title p{color:var(--muted)}
+/* sobre */
+.about{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.about .card{background:var(--k);border-radius:24px;padding:40px;color:var(--c);position:relative;overflow:hidden}
+.about .card .pole{position:absolute;left:0;right:0;top:0}
+.about .card blockquote{font-family:'Playfair Display';font-style:italic;font-weight:700;font-size:1.6rem;line-height:1.3;margin:18px 0}
+.about .card cite{font-family:Oswald;letter-spacing:.2em;font-style:normal;color:var(--muted);font-size:.85rem}
+.about h3{font-family:Anton;font-weight:400;font-size:2.6rem;line-height:1;margin-bottom:16px;text-transform:uppercase}
+.about p{margin-bottom:14px;color:#3d3933}
+/* serviços */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.svc{background:#1d1c1b;border:1px solid #2e2c29;border-radius:20px;padding:30px 26px;transition:border-color .2s,transform .2s}
+.svc:hover{border-color:var(--r);transform:translateY(-4px)}
+.svc .ic{width:54px;height:54px;border-radius:50%;background:var(--r);display:grid;place-items:center;margin-bottom:18px}
+.svc .ic svg{width:28px;height:28px;stroke:var(--c);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-family:Oswald;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:1.3rem;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:.96rem}
+.center{text-align:center;margin-top:44px}
+/* diferenciais */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+.why div{border-top:3px solid var(--k);padding-top:18px}
+.why b{font-family:Anton;font-weight:400;color:var(--r);font-size:2.2rem;line-height:1}
+.why h3{font-family:Oswald;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:1.2rem;margin:6px 0}
+.why p{color:#4a453e}
+/* local */
+.local{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.info{background:#1d1c1b;border:1px solid #2e2c29;border-radius:22px;padding:30px}
+.row{display:flex;gap:18px;align-items:flex-start;padding:16px 0;border-bottom:1px solid #2e2c29}
+.row:last-child{border-bottom:0}
+.row .ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--r);display:grid;place-items:center}
+.row .ic svg{width:24px;height:24px;color:var(--c)}
+.row small{font-family:Oswald;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;font-size:.78rem}
+.row strong{display:block;font-family:Oswald;font-weight:500;font-size:1.3rem;letter-spacing:.02em}
+.mapcard{border-radius:22px;overflow:hidden;position:relative;min-height:320px;background:var(--n);display:flex;flex-direction:column;justify-content:flex-end;padding:30px}
+.mapcard .grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(243,236,224,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(243,236,224,.07) 1px,transparent 1px);background-size:34px 34px}
+.mapcard .road{position:absolute;background:rgba(243,236,224,.14)}
+.mapcard .pin{position:absolute;top:34%;left:50%;transform:translate(-50%,-50%)}
+.mapcard .pin svg{width:74px;height:74px;color:var(--r);filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+.mapcard h3{position:relative;font-family:Anton;font-weight:400;font-size:2rem;line-height:1.05;margin-bottom:14px}
+.mapcard .btn{position:relative;align-self:flex-start}
+/* final cta */
+.final{text-align:center;background:var(--r);color:var(--c);padding:80px 0}
+.final h2{font-family:Anton;font-weight:400;font-size:clamp(2.6rem,9vw,5rem);line-height:1;text-transform:uppercase}
+.final .script{color:var(--k);margin:6px 0 26px}
+.final p{max-width:520px;margin:0 auto 30px;color:#f6dcd7}
+.final .btn{background:var(--k);color:var(--c)}
+.final .btn:hover{background:#000;transform:translateY(-2px)}
+footer{padding:40px 0 110px;text-align:center;color:var(--muted);font-size:.9rem}
+footer .ig{display:flex;gap:22px;justify-content:center;margin:14px 0;font-family:Oswald;letter-spacing:.12em;color:var(--c)}
+footer .ig a:hover{color:var(--r)}
+/* botão flutuante */
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:62px;height:62px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.float svg{width:34px;height:34px}
+.float:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2s infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.on{opacity:1;transform:none}
+@media (max-width:820px){
+ .about,.local{grid-template-columns:1fr} section{padding:70px 0}
+ header .btn span{display:none} header .btn{padding:10px 12px}
+ .brand b{font-size:.9rem}
+ .hero:after{display:none} .hero:before{width:60px;top:-600px;right:-30px;opacity:.55}
+ .stats .wrap{gap:4px} .stats span{font-size:.7rem;letter-spacing:.08em}
+}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.float:after{animation:none}}
+</style></head><body>
+<div class="pole"></div>
+<header><div class="wrap">
+ <a class="brand" href="#inicio"><svg viewBox="58 58 964 964" role="img" aria-label="Logo Salão Company - Cothy Nunes"><defs>
+<path id="th" d="M 540 540 m -330 0 a 330 330 0 1 1 660 0"/><path id="bh" d="M 540 540 m -370 0 a 370 370 0 0 0 740 0"/></defs>
+<circle cx="540" cy="540" r="472" fill="#f3ece0"/><polygon points="980.0,540.0 979.4,563.0 1008.9,594.3 1011.1,569.6" fill="#b3261e"/><polygon points="979.4,563.0 977.6,586.0 1005.4,618.7 1008.9,594.3" fill="#f3ece0"/><polygon points="977.6,586.0 974.6,608.8 1000.6,643.0 1005.4,618.7" fill="#1d2b4f"/><polygon points="974.6,608.8 970.4,631.5 994.6,666.9 1000.6,643.0" fill="#f3ece0"/><polygon points="970.4,631.5 965.0,653.9 987.3,690.5 994.6,666.9" fill="#b3261e"/><polygon points="965.0,653.9 958.5,676.0 978.9,713.8 987.3,690.5" fill="#f3ece0"/><polygon points="958.5,676.0 950.8,697.7 969.2,736.5 978.9,713.8" fill="#1d2b4f"/><polygon points="950.8,697.7 942.0,719.0 958.3,758.7 969.2,736.5" fill="#f3ece0"/><polygon points="942.0,719.0 932.0,739.8 946.3,780.3 958.3,758.7" fill="#b3261e"/><polygon points="932.0,739.8 921.1,760.0 933.1,801.2 946.3,780.3" fill="#f3ece0"/><polygon points="921.1,760.0 909.0,779.6 918.9,821.4 933.1,801.2" fill="#1d2b4f"/><polygon points="909.0,779.6 896.0,798.6 903.7,840.9 918.9,821.4" fill="#f3ece0"/><polygon points="896.0,798.6 881.9,816.9 887.4,859.5 903.7,840.9" fill="#b3261e"/><polygon points="881.9,816.9 867.0,834.4 870.2,877.2 887.4,859.5" fill="#f3ece0"/><polygon points="867.0,834.4 851.1,851.1 852.1,894.1 870.2,877.2" fill="#1d2b4f"/><polygon points="851.1,851.1 834.4,867.0 833.2,909.9 852.1,894.1" fill="#f3ece0"/><polygon points="834.4,867.0 816.9,881.9 813.4,924.7 833.2,909.9" fill="#b3261e"/><polygon points="816.9,881.9 798.6,896.0 792.9,938.5 813.4,924.7" fill="#f3ece0"/><polygon points="798.6,896.0 779.6,909.0 771.7,951.2 792.9,938.5" fill="#1d2b4f"/><polygon points="779.6,909.0 760.0,921.1 749.9,962.8 771.7,951.2" fill="#f3ece0"/><polygon points="760.0,921.1 739.8,932.0 727.5,973.2 749.9,962.8" fill="#b3261e"/><polygon points="739.8,932.0 719.0,942.0 704.5,982.4 727.5,973.2" fill="#f3ece0"/><polygon points="719.0,942.0 697.7,950.8 681.1,990.4 704.5,982.4" fill="#1d2b4f"/><polygon points="697.7,950.8 676.0,958.5 657.4,997.2 681.1,990.4" fill="#f3ece0"/><polygon points="676.0,958.5 653.9,965.0 633.3,1002.7 657.4,997.2" fill="#b3261e"/><polygon points="653.9,965.0 631.5,970.4 609.0,1006.9 633.3,1002.7" fill="#f3ece0"/><polygon points="631.5,970.4 608.8,974.6 584.4,1009.9 609.0,1006.9" fill="#1d2b4f"/><polygon points="608.8,974.6 586.0,977.6 559.8,1011.6 584.4,1009.9" fill="#f3ece0"/><polygon points="586.0,977.6 563.0,979.4 535.1,1012.0 559.8,1011.6" fill="#b3261e"/><polygon points="563.0,979.4 540.0,980.0 510.4,1011.1 535.1,1012.0" fill="#f3ece0"/><polygon points="540.0,980.0 517.0,979.4 485.7,1008.9 510.4,1011.1" fill="#1d2b4f"/><polygon points="517.0,979.4 494.0,977.6 461.3,1005.4 485.7,1008.9" fill="#f3ece0"/><polygon points="494.0,977.6 471.2,974.6 437.0,1000.6 461.3,1005.4" fill="#b3261e"/><polygon points="471.2,974.6 448.5,970.4 413.1,994.6 437.0,1000.6" fill="#f3ece0"/><polygon points="448.5,970.4 426.1,965.0 389.5,987.3 413.1,994.6" fill="#1d2b4f"/><polygon points="426.1,965.0 404.0,958.5 366.2,978.9 389.5,987.3" fill="#f3ece0"/><polygon points="404.0,958.5 382.3,950.8 343.5,969.2 366.2,978.9" fill="#b3261e"/><polygon points="382.3,950.8 361.0,942.0 321.3,958.3 343.5,969.2" fill="#f3ece0"/><polygon points="361.0,942.0 340.2,932.0 299.7,946.3 321.3,958.3" fill="#1d2b4f"/><polygon points="340.2,932.0 320.0,921.1 278.8,933.1 299.7,946.3" fill="#f3ece0"/><polygon points="320.0,921.1 300.4,909.0 258.6,918.9 278.8,933.1" fill="#b3261e"/><polygon points="300.4,909.0 281.4,896.0 239.1,903.7 258.6,918.9" fill="#f3ece0"/><polygon points="281.4,896.0 263.1,881.9 220.5,887.4 239.1,903.7" fill="#1d2b4f"/><polygon points="263.1,881.9 245.6,867.0 202.8,870.2 220.5,887.4" fill="#f3ece0"/><polygon points="245.6,867.0 228.9,851.1 185.9,852.1 202.8,870.2" fill="#b3261e"/><polygon points="228.9,851.1 213.0,834.4 170.1,833.2 185.9,852.1" fill="#f3ece0"/><polygon points="213.0,834.4 198.1,816.9 155.3,813.4 170.1,833.2" fill="#1d2b4f"/><polygon points="198.1,816.9 184.0,798.6 141.5,792.9 155.3,813.4" fill="#f3ece0"/><polygon points="184.0,798.6 171.0,779.6 128.8,771.7 141.5,792.9" fill="#b3261e"/><polygon points="171.0,779.6 158.9,760.0 117.2,749.9 128.8,771.7" fill="#f3ece0"/><polygon points="158.9,760.0 148.0,739.8 106.8,727.5 117.2,749.9" fill="#1d2b4f"/><polygon points="148.0,739.8 138.0,719.0 97.6,704.5 106.8,727.5" fill="#f3ece0"/><polygon points="138.0,719.0 129.2,697.7 89.6,681.1 97.6,704.5" fill="#b3261e"/><polygon points="129.2,697.7 121.5,676.0 82.8,657.4 89.6,681.1" fill="#f3ece0"/><polygon points="121.5,676.0 115.0,653.9 77.3,633.3 82.8,657.4" fill="#1d2b4f"/><polygon points="115.0,653.9 109.6,631.5 73.1,609.0 77.3,633.3" fill="#f3ece0"/><polygon points="109.6,631.5 105.4,608.8 70.1,584.4 73.1,609.0" fill="#b3261e"/><polygon points="105.4,608.8 102.4,586.0 68.4,559.8 70.1,584.4" fill="#f3ece0"/><polygon points="102.4,586.0 100.6,563.0 68.0,535.1 68.4,559.8" fill="#1d2b4f"/><polygon points="100.6,563.0 100.0,540.0 68.9,510.4 68.0,535.1" fill="#f3ece0"/><polygon points="100.0,540.0 100.6,517.0 71.1,485.7 68.9,510.4" fill="#b3261e"/><polygon points="100.6,517.0 102.4,494.0 74.6,461.3 71.1,485.7" fill="#f3ece0"/><polygon points="102.4,494.0 105.4,471.2 79.4,437.0 74.6,461.3" fill="#1d2b4f"/><polygon points="105.4,471.2 109.6,448.5 85.4,413.1 79.4,437.0" fill="#f3ece0"/><polygon points="109.6,448.5 115.0,426.1 92.7,389.5 85.4,413.1" fill="#b3261e"/><polygon points="115.0,426.1 121.5,404.0 101.1,366.2 92.7,389.5" fill="#f3ece0"/><polygon points="121.5,404.0 129.2,382.3 110.8,343.5 101.1,366.2" fill="#1d2b4f"/><polygon points="129.2,382.3 138.0,361.0 121.7,321.3 110.8,343.5" fill="#f3ece0"/><polygon points="138.0,361.0 148.0,340.2 133.7,299.7 121.7,321.3" fill="#b3261e"/><polygon points="148.0,340.2 158.9,320.0 146.9,278.8 133.7,299.7" fill="#f3ece0"/><polygon points="158.9,320.0 171.0,300.4 161.1,258.6 146.9,278.8" fill="#1d2b4f"/><polygon points="171.0,300.4 184.0,281.4 176.3,239.1 161.1,258.6" fill="#f3ece0"/><polygon points="184.0,281.4 198.1,263.1 192.6,220.5 176.3,239.1" fill="#b3261e"/><polygon points="198.1,263.1 213.0,245.6 209.8,202.8 192.6,220.5" fill="#f3ece0"/><polygon points="213.0,245.6 228.9,228.9 227.9,185.9 209.8,202.8" fill="#1d2b4f"/><polygon points="228.9,228.9 245.6,213.0 246.8,170.1 227.9,185.9" fill="#f3ece0"/><polygon points="245.6,213.0 263.1,198.1 266.6,155.3 246.8,170.1" fill="#b3261e"/><polygon points="263.1,198.1 281.4,184.0 287.1,141.5 266.6,155.3" fill="#f3ece0"/><polygon points="281.4,184.0 300.4,171.0 308.3,128.8 287.1,141.5" fill="#1d2b4f"/><polygon points="300.4,171.0 320.0,158.9 330.1,117.2 308.3,128.8" fill="#f3ece0"/><polygon points="320.0,158.9 340.2,148.0 352.5,106.8 330.1,117.2" fill="#b3261e"/><polygon points="340.2,148.0 361.0,138.0 375.5,97.6 352.5,106.8" fill="#f3ece0"/><polygon points="361.0,138.0 382.3,129.2 398.9,89.6 375.5,97.6" fill="#1d2b4f"/><polygon points="382.3,129.2 404.0,121.5 422.6,82.8 398.9,89.6" fill="#f3ece0"/><polygon points="404.0,121.5 426.1,115.0 446.7,77.3 422.6,82.8" fill="#b3261e"/><polygon points="426.1,115.0 448.5,109.6 471.0,73.1 446.7,77.3" fill="#f3ece0"/><polygon points="448.5,109.6 471.2,105.4 495.6,70.1 471.0,73.1" fill="#1d2b4f"/><polygon points="471.2,105.4 494.0,102.4 520.2,68.4 495.6,70.1" fill="#f3ece0"/><polygon points="494.0,102.4 517.0,100.6 544.9,68.0 520.2,68.4" fill="#b3261e"/><polygon points="517.0,100.6 540.0,100.0 569.6,68.9 544.9,68.0" fill="#f3ece0"/><polygon points="540.0,100.0 563.0,100.6 594.3,71.1 569.6,68.9" fill="#1d2b4f"/><polygon points="563.0,100.6 586.0,102.4 618.7,74.6 594.3,71.1" fill="#f3ece0"/><polygon points="586.0,102.4 608.8,105.4 643.0,79.4 618.7,74.6" fill="#b3261e"/><polygon points="608.8,105.4 631.5,109.6 666.9,85.4 643.0,79.4" fill="#f3ece0"/><polygon points="631.5,109.6 653.9,115.0 690.5,92.7 666.9,85.4" fill="#1d2b4f"/><polygon points="653.9,115.0 676.0,121.5 713.8,101.1 690.5,92.7" fill="#f3ece0"/><polygon points="676.0,121.5 697.7,129.2 736.5,110.8 713.8,101.1" fill="#b3261e"/><polygon points="697.7,129.2 719.0,138.0 758.7,121.7 736.5,110.8" fill="#f3ece0"/><polygon points="719.0,138.0 739.8,148.0 780.3,133.7 758.7,121.7" fill="#1d2b4f"/><polygon points="739.8,148.0 760.0,158.9 801.2,146.9 780.3,133.7" fill="#f3ece0"/><polygon points="760.0,158.9 779.6,171.0 821.4,161.1 801.2,146.9" fill="#b3261e"/><polygon points="779.6,171.0 798.6,184.0 840.9,176.3 821.4,161.1" fill="#f3ece0"/><polygon points="798.6,184.0 816.9,198.1 859.5,192.6 840.9,176.3" fill="#1d2b4f"/><polygon points="816.9,198.1 834.4,213.0 877.2,209.8 859.5,192.6" fill="#f3ece0"/><polygon points="834.4,213.0 851.1,228.9 894.1,227.9 877.2,209.8" fill="#b3261e"/><polygon points="851.1,228.9 867.0,245.6 909.9,246.8 894.1,227.9" fill="#f3ece0"/><polygon points="867.0,245.6 881.9,263.1 924.7,266.6 909.9,246.8" fill="#1d2b4f"/><polygon points="881.9,263.1 896.0,281.4 938.5,287.1 924.7,266.6" fill="#f3ece0"/><polygon points="896.0,281.4 909.0,300.4 951.2,308.3 938.5,287.1" fill="#b3261e"/><polygon points="909.0,300.4 921.1,320.0 962.8,330.1 951.2,308.3" fill="#f3ece0"/><polygon points="921.1,320.0 932.0,340.2 973.2,352.5 962.8,330.1" fill="#1d2b4f"/><polygon points="932.0,340.2 942.0,361.0 982.4,375.5 973.2,352.5" fill="#f3ece0"/><polygon points="942.0,361.0 950.8,382.3 990.4,398.9 982.4,375.5" fill="#b3261e"/><polygon points="950.8,382.3 958.5,404.0 997.2,422.6 990.4,398.9" fill="#f3ece0"/><polygon points="958.5,404.0 965.0,426.1 1002.7,446.7 997.2,422.6" fill="#1d2b4f"/><polygon points="965.0,426.1 970.4,448.5 1006.9,471.0 1002.7,446.7" fill="#f3ece0"/><polygon points="970.4,448.5 974.6,471.2 1009.9,495.6 1006.9,471.0" fill="#b3261e"/><polygon points="974.6,471.2 977.6,494.0 1011.6,520.2 1009.9,495.6" fill="#f3ece0"/><polygon points="977.6,494.0 979.4,517.0 1012.0,544.9 1011.6,520.2" fill="#1d2b4f"/><polygon points="979.4,517.0 980.0,540.0 1011.1,569.6 1012.0,544.9" fill="#f3ece0"/>
+<circle cx="540" cy="540" r="440" fill="#141414"/><circle cx="540" cy="540" r="420" fill="none" stroke="#f3ece0" stroke-width="3"/>
+<circle cx="540" cy="540" r="275" fill="#f3ece0"/><circle cx="540" cy="540" r="260" fill="none" stroke="#141414" stroke-width="3"/>
+<text font-family="Oswald" font-weight="700" font-size="76" letter-spacing="16" fill="#f3ece0" text-anchor="middle"><textPath href="#th" startOffset="50%">COTHY NUNES</textPath></text>
+<text font-family="Oswald" font-weight="400" font-size="46" letter-spacing="14" fill="#f3ece0" text-anchor="middle" dominant-baseline="hanging"><textPath href="#bh" startOffset="50%">BELO HORIZONTE · MG</textPath></text>
+<circle cx="200" cy="540" r="12" fill="#b3261e"/><circle cx="880" cy="540" r="12" fill="#b3261e"/>
+<text x="540" y="500" font-family="Pinyon Script" font-size="100" fill="#b3261e" text-anchor="middle">Salão</text>
+<text x="540" y="610" font-family="Playfair Display" font-weight="900" font-size="92" fill="#141414" text-anchor="middle">COMPANY</text>
+<text x="540" y="680" font-family="Oswald" font-weight="400" font-size="34" letter-spacing="10" fill="#141414" text-anchor="middle">EST. 1996</text></svg><b>SALÃO COMPANY</b></a>
+ <a class="btn btn-r" href="https://wa.me/5531985643321?text=Ol%C3%A1%2C%20Cothy!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg><span>Agendar</span></a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+ <div class="logo"><svg viewBox="58 58 964 964" role="img" aria-label="Logo Salão Company - Cothy Nunes"><defs>
+<path id="tm" d="M 540 540 m -330 0 a 330 330 0 1 1 660 0"/><path id="bm" d="M 540 540 m -370 0 a 370 370 0 0 0 740 0"/></defs>
+<circle cx="540" cy="540" r="472" fill="#f3ece0"/><polygon points="980.0,540.0 979.4,563.0 1008.9,594.3 1011.1,569.6" fill="#b3261e"/><polygon points="979.4,563.0 977.6,586.0 1005.4,618.7 1008.9,594.3" fill="#f3ece0"/><polygon points="977.6,586.0 974.6,608.8 1000.6,643.0 1005.4,618.7" fill="#1d2b4f"/><polygon points="974.6,608.8 970.4,631.5 994.6,666.9 1000.6,643.0" fill="#f3ece0"/><polygon points="970.4,631.5 965.0,653.9 987.3,690.5 994.6,666.9" fill="#b3261e"/><polygon points="965.0,653.9 958.5,676.0 978.9,713.8 987.3,690.5" fill="#f3ece0"/><polygon points="958.5,676.0 950.8,697.7 969.2,736.5 978.9,713.8" fill="#1d2b4f"/><polygon points="950.8,697.7 942.0,719.0 958.3,758.7 969.2,736.5" fill="#f3ece0"/><polygon points="942.0,719.0 932.0,739.8 946.3,780.3 958.3,758.7" fill="#b3261e"/><polygon points="932.0,739.8 921.1,760.0 933.1,801.2 946.3,780.3" fill="#f3ece0"/><polygon points="921.1,760.0 909.0,779.6 918.9,821.4 933.1,801.2" fill="#1d2b4f"/><polygon points="909.0,779.6 896.0,798.6 903.7,840.9 918.9,821.4" fill="#f3ece0"/><polygon points="896.0,798.6 881.9,816.9 887.4,859.5 903.7,840.9" fill="#b3261e"/><polygon points="881.9,816.9 867.0,834.4 870.2,877.2 887.4,859.5" fill="#f3ece0"/><polygon points="867.0,834.4 851.1,851.1 852.1,894.1 870.2,877.2" fill="#1d2b4f"/><polygon points="851.1,851.1 834.4,867.0 833.2,909.9 852.1,894.1" fill="#f3ece0"/><polygon points="834.4,867.0 816.9,881.9 813.4,924.7 833.2,909.9" fill="#b3261e"/><polygon points="816.9,881.9 798.6,896.0 792.9,938.5 813.4,924.7" fill="#f3ece0"/><polygon points="798.6,896.0 779.6,909.0 771.7,951.2 792.9,938.5" fill="#1d2b4f"/><polygon points="779.6,909.0 760.0,921.1 749.9,962.8 771.7,951.2" fill="#f3ece0"/><polygon points="760.0,921.1 739.8,932.0 727.5,973.2 749.9,962.8" fill="#b3261e"/><polygon points="739.8,932.0 719.0,942.0 704.5,982.4 727.5,973.2" fill="#f3ece0"/><polygon points="719.0,942.0 697.7,950.8 681.1,990.4 704.5,982.4" fill="#1d2b4f"/><polygon points="697.7,950.8 676.0,958.5 657.4,997.2 681.1,990.4" fill="#f3ece0"/><polygon points="676.0,958.5 653.9,965.0 633.3,1002.7 657.4,997.2" fill="#b3261e"/><polygon points="653.9,965.0 631.5,970.4 609.0,1006.9 633.3,1002.7" fill="#f3ece0"/><polygon points="631.5,970.4 608.8,974.6 584.4,1009.9 609.0,1006.9" fill="#1d2b4f"/><polygon points="608.8,974.6 586.0,977.6 559.8,1011.6 584.4,1009.9" fill="#f3ece0"/><polygon points="586.0,977.6 563.0,979.4 535.1,1012.0 559.8,1011.6" fill="#b3261e"/><polygon points="563.0,979.4 540.0,980.0 510.4,1011.1 535.1,1012.0" fill="#f3ece0"/><polygon points="540.0,980.0 517.0,979.4 485.7,1008.9 510.4,1011.1" fill="#1d2b4f"/><polygon points="517.0,979.4 494.0,977.6 461.3,1005.4 485.7,1008.9" fill="#f3ece0"/><polygon points="494.0,977.6 471.2,974.6 437.0,1000.6 461.3,1005.4" fill="#b3261e"/><polygon points="471.2,974.6 448.5,970.4 413.1,994.6 437.0,1000.6" fill="#f3ece0"/><polygon points="448.5,970.4 426.1,965.0 389.5,987.3 413.1,994.6" fill="#1d2b4f"/><polygon points="426.1,965.0 404.0,958.5 366.2,978.9 389.5,987.3" fill="#f3ece0"/><polygon points="404.0,958.5 382.3,950.8 343.5,969.2 366.2,978.9" fill="#b3261e"/><polygon points="382.3,950.8 361.0,942.0 321.3,958.3 343.5,969.2" fill="#f3ece0"/><polygon points="361.0,942.0 340.2,932.0 299.7,946.3 321.3,958.3" fill="#1d2b4f"/><polygon points="340.2,932.0 320.0,921.1 278.8,933.1 299.7,946.3" fill="#f3ece0"/><polygon points="320.0,921.1 300.4,909.0 258.6,918.9 278.8,933.1" fill="#b3261e"/><polygon points="300.4,909.0 281.4,896.0 239.1,903.7 258.6,918.9" fill="#f3ece0"/><polygon points="281.4,896.0 263.1,881.9 220.5,887.4 239.1,903.7" fill="#1d2b4f"/><polygon points="263.1,881.9 245.6,867.0 202.8,870.2 220.5,887.4" fill="#f3ece0"/><polygon points="245.6,867.0 228.9,851.1 185.9,852.1 202.8,870.2" fill="#b3261e"/><polygon points="228.9,851.1 213.0,834.4 170.1,833.2 185.9,852.1" fill="#f3ece0"/><polygon points="213.0,834.4 198.1,816.9 155.3,813.4 170.1,833.2" fill="#1d2b4f"/><polygon points="198.1,816.9 184.0,798.6 141.5,792.9 155.3,813.4" fill="#f3ece0"/><polygon points="184.0,798.6 171.0,779.6 128.8,771.7 141.5,792.9" fill="#b3261e"/><polygon points="171.0,779.6 158.9,760.0 117.2,749.9 128.8,771.7" fill="#f3ece0"/><polygon points="158.9,760.0 148.0,739.8 106.8,727.5 117.2,749.9" fill="#1d2b4f"/><polygon points="148.0,739.8 138.0,719.0 97.6,704.5 106.8,727.5" fill="#f3ece0"/><polygon points="138.0,719.0 129.2,697.7 89.6,681.1 97.6,704.5" fill="#b3261e"/><polygon points="129.2,697.7 121.5,676.0 82.8,657.4 89.6,681.1" fill="#f3ece0"/><polygon points="121.5,676.0 115.0,653.9 77.3,633.3 82.8,657.4" fill="#1d2b4f"/><polygon points="115.0,653.9 109.6,631.5 73.1,609.0 77.3,633.3" fill="#f3ece0"/><polygon points="109.6,631.5 105.4,608.8 70.1,584.4 73.1,609.0" fill="#b3261e"/><polygon points="105.4,608.8 102.4,586.0 68.4,559.8 70.1,584.4" fill="#f3ece0"/><polygon points="102.4,586.0 100.6,563.0 68.0,535.1 68.4,559.8" fill="#1d2b4f"/><polygon points="100.6,563.0 100.0,540.0 68.9,510.4 68.0,535.1" fill="#f3ece0"/><polygon points="100.0,540.0 100.6,517.0 71.1,485.7 68.9,510.4" fill="#b3261e"/><polygon points="100.6,517.0 102.4,494.0 74.6,461.3 71.1,485.7" fill="#f3ece0"/><polygon points="102.4,494.0 105.4,471.2 79.4,437.0 74.6,461.3" fill="#1d2b4f"/><polygon points="105.4,471.2 109.6,448.5 85.4,413.1 79.4,437.0" fill="#f3ece0"/><polygon points="109.6,448.5 115.0,426.1 92.7,389.5 85.4,413.1" fill="#b3261e"/><polygon points="115.0,426.1 121.5,404.0 101.1,366.2 92.7,389.5" fill="#f3ece0"/><polygon points="121.5,404.0 129.2,382.3 110.8,343.5 101.1,366.2" fill="#1d2b4f"/><polygon points="129.2,382.3 138.0,361.0 121.7,321.3 110.8,343.5" fill="#f3ece0"/><polygon points="138.0,361.0 148.0,340.2 133.7,299.7 121.7,321.3" fill="#b3261e"/><polygon points="148.0,340.2 158.9,320.0 146.9,278.8 133.7,299.7" fill="#f3ece0"/><polygon points="158.9,320.0 171.0,300.4 161.1,258.6 146.9,278.8" fill="#1d2b4f"/><polygon points="171.0,300.4 184.0,281.4 176.3,239.1 161.1,258.6" fill="#f3ece0"/><polygon points="184.0,281.4 198.1,263.1 192.6,220.5 176.3,239.1" fill="#b3261e"/><polygon points="198.1,263.1 213.0,245.6 209.8,202.8 192.6,220.5" fill="#f3ece0"/><polygon points="213.0,245.6 228.9,228.9 227.9,185.9 209.8,202.8" fill="#1d2b4f"/><polygon points="228.9,228.9 245.6,213.0 246.8,170.1 227.9,185.9" fill="#f3ece0"/><polygon points="245.6,213.0 263.1,198.1 266.6,155.3 246.8,170.1" fill="#b3261e"/><polygon points="263.1,198.1 281.4,184.0 287.1,141.5 266.6,155.3" fill="#f3ece0"/><polygon points="281.4,184.0 300.4,171.0 308.3,128.8 287.1,141.5" fill="#1d2b4f"/><polygon points="300.4,171.0 320.0,158.9 330.1,117.2 308.3,128.8" fill="#f3ece0"/><polygon points="320.0,158.9 340.2,148.0 352.5,106.8 330.1,117.2" fill="#b3261e"/><polygon points="340.2,148.0 361.0,138.0 375.5,97.6 352.5,106.8" fill="#f3ece0"/><polygon points="361.0,138.0 382.3,129.2 398.9,89.6 375.5,97.6" fill="#1d2b4f"/><polygon points="382.3,129.2 404.0,121.5 422.6,82.8 398.9,89.6" fill="#f3ece0"/><polygon points="404.0,121.5 426.1,115.0 446.7,77.3 422.6,82.8" fill="#b3261e"/><polygon points="426.1,115.0 448.5,109.6 471.0,73.1 446.7,77.3" fill="#f3ece0"/><polygon points="448.5,109.6 471.2,105.4 495.6,70.1 471.0,73.1" fill="#1d2b4f"/><polygon points="471.2,105.4 494.0,102.4 520.2,68.4 495.6,70.1" fill="#f3ece0"/><polygon points="494.0,102.4 517.0,100.6 544.9,68.0 520.2,68.4" fill="#b3261e"/><polygon points="517.0,100.6 540.0,100.0 569.6,68.9 544.9,68.0" fill="#f3ece0"/><polygon points="540.0,100.0 563.0,100.6 594.3,71.1 569.6,68.9" fill="#1d2b4f"/><polygon points="563.0,100.6 586.0,102.4 618.7,74.6 594.3,71.1" fill="#f3ece0"/><polygon points="586.0,102.4 608.8,105.4 643.0,79.4 618.7,74.6" fill="#b3261e"/><polygon points="608.8,105.4 631.5,109.6 666.9,85.4 643.0,79.4" fill="#f3ece0"/><polygon points="631.5,109.6 653.9,115.0 690.5,92.7 666.9,85.4" fill="#1d2b4f"/><polygon points="653.9,115.0 676.0,121.5 713.8,101.1 690.5,92.7" fill="#f3ece0"/><polygon points="676.0,121.5 697.7,129.2 736.5,110.8 713.8,101.1" fill="#b3261e"/><polygon points="697.7,129.2 719.0,138.0 758.7,121.7 736.5,110.8" fill="#f3ece0"/><polygon points="719.0,138.0 739.8,148.0 780.3,133.7 758.7,121.7" fill="#1d2b4f"/><polygon points="739.8,148.0 760.0,158.9 801.2,146.9 780.3,133.7" fill="#f3ece0"/><polygon points="760.0,158.9 779.6,171.0 821.4,161.1 801.2,146.9" fill="#b3261e"/><polygon points="779.6,171.0 798.6,184.0 840.9,176.3 821.4,161.1" fill="#f3ece0"/><polygon points="798.6,184.0 816.9,198.1 859.5,192.6 840.9,176.3" fill="#1d2b4f"/><polygon points="816.9,198.1 834.4,213.0 877.2,209.8 859.5,192.6" fill="#f3ece0"/><polygon points="834.4,213.0 851.1,228.9 894.1,227.9 877.2,209.8" fill="#b3261e"/><polygon points="851.1,228.9 867.0,245.6 909.9,246.8 894.1,227.9" fill="#f3ece0"/><polygon points="867.0,245.6 881.9,263.1 924.7,266.6 909.9,246.8" fill="#1d2b4f"/><polygon points="881.9,263.1 896.0,281.4 938.5,287.1 924.7,266.6" fill="#f3ece0"/><polygon points="896.0,281.4 909.0,300.4 951.2,308.3 938.5,287.1" fill="#b3261e"/><polygon points="909.0,300.4 921.1,320.0 962.8,330.1 951.2,308.3" fill="#f3ece0"/><polygon points="921.1,320.0 932.0,340.2 973.2,352.5 962.8,330.1" fill="#1d2b4f"/><polygon points="932.0,340.2 942.0,361.0 982.4,375.5 973.2,352.5" fill="#f3ece0"/><polygon points="942.0,361.0 950.8,382.3 990.4,398.9 982.4,375.5" fill="#b3261e"/><polygon points="950.8,382.3 958.5,404.0 997.2,422.6 990.4,398.9" fill="#f3ece0"/><polygon points="958.5,404.0 965.0,426.1 1002.7,446.7 997.2,422.6" fill="#1d2b4f"/><polygon points="965.0,426.1 970.4,448.5 1006.9,471.0 1002.7,446.7" fill="#f3ece0"/><polygon points="970.4,448.5 974.6,471.2 1009.9,495.6 1006.9,471.0" fill="#b3261e"/><polygon points="974.6,471.2 977.6,494.0 1011.6,520.2 1009.9,495.6" fill="#f3ece0"/><polygon points="977.6,494.0 979.4,517.0 1012.0,544.9 1011.6,520.2" fill="#1d2b4f"/><polygon points="979.4,517.0 980.0,540.0 1011.1,569.6 1012.0,544.9" fill="#f3ece0"/>
+<circle cx="540" cy="540" r="440" fill="#141414"/><circle cx="540" cy="540" r="420" fill="none" stroke="#f3ece0" stroke-width="3"/>
+<circle cx="540" cy="540" r="275" fill="#f3ece0"/><circle cx="540" cy="540" r="260" fill="none" stroke="#141414" stroke-width="3"/>
+<text font-family="Oswald" font-weight="700" font-size="76" letter-spacing="16" fill="#f3ece0" text-anchor="middle"><textPath href="#tm" startOffset="50%">COTHY NUNES</textPath></text>
+<text font-family="Oswald" font-weight="400" font-size="46" letter-spacing="14" fill="#f3ece0" text-anchor="middle" dominant-baseline="hanging"><textPath href="#bm" startOffset="50%">BELO HORIZONTE · MG</textPath></text>
+<circle cx="200" cy="540" r="12" fill="#b3261e"/><circle cx="880" cy="540" r="12" fill="#b3261e"/>
+<text x="540" y="500" font-family="Pinyon Script" font-size="100" fill="#b3261e" text-anchor="middle">Salão</text>
+<text x="540" y="610" font-family="Playfair Display" font-weight="900" font-size="92" fill="#141414" text-anchor="middle">COMPANY</text>
+<text x="540" y="680" font-family="Oswald" font-weight="400" font-size="34" letter-spacing="10" fill="#141414" text-anchor="middle">EST. 1996</text></svg></div>
+ <div class="kicker">Cabeleireiro · Barbeiro · Salgado Filho, BH</div>
+ <h1>30 ANOS DE<br>ESTILO E CUIDADO</h1>
+ <span class="script">com Cothy Nunes</span>
+ <p class="lead">Um salão que preza pela excelência e pelo bom atendimento. Corte, barba e aquele acabamento caprichado, do jeito que você gosta.</p>
+ <div class="ctas">
+  <a class="btn btn-r" href="https://wa.me/5531985643321?text=Ol%C3%A1%2C%20Cothy!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>Agendar no WhatsApp</a>
+  <a class="btn btn-o" href="#local">Como chegar</a>
+ </div>
+</div></section>
+
+<div class="stats"><div class="wrap">
+ <div><b>30</b><span>anos de salão</span></div>
+ <div><b>1996</b><span>desde</span></div>
+ <div><b>BH</b><span>Salgado Filho</span></div>
+</div></div>
+<div class="pole"></div>
+
+<section class="light" id="sobre"><div class="wrap about">
+ <div class="card reveal"><div class="pole"></div>
+  <span class="kicker">Desde 1996</span>
+  <blockquote>“Um salão que preza pela excelência e bom atendimento.”</blockquote>
+  <cite>— COTHY NUNES</cite>
+ </div>
+ <div class="reveal">
+  <span class="script" style="font-size:2.6rem;margin-bottom:14px">Prazer,</span>
+  <h3>Salão Company</h3>
+  <p>Há 30 anos o Salão Company faz parte do Salgado Filho. À frente da cadeira está o <strong>Cothy Nunes</strong>, cabeleireiro e barbeiro, que atende cada cliente com a mesma dedicação desde o primeiro dia.</p>
+  <p>Aqui o atendimento é próximo, sem pressa e com horário marcado. Você chega, senta e sai do jeito que queria.</p>
+  <a class="btn btn-r" style="margin-top:12px" href="https://wa.me/5531985643321?text=Ol%C3%A1%2C%20Cothy!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>Marcar meu horário</a>
+ </div>
+</div></section>
+
+<section class="dark" id="servicos"><div class="wrap">
+ <div class="title reveal"><span class="script">o que fazemos</span><h2>Serviços</h2><p>Consulte valores e disponibilidade direto pelo WhatsApp.</p></div>
+ <div class="grid">
+  <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Corte de cabelo</h3><p>Do clássico ao moderno, com acabamento na tesoura e na máquina.</p></div>
+  <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17 15 5l4 4-12 12H3z"/><path d="M13 7l4 4"/></svg></div><h3>Barba</h3><p>Desenho, alinhamento e navalha para a barba ficar no ponto.</p></div>
+  <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c-4 0-7 3-7 7 0 5 7 11 7 11s7-6 7-11c0-4-3-7-7-7z"/><path d="M9 10h6"/></svg></div><h3>Cabelo + Barba</h3><p>O combo completo para sair renovado de uma vez só.</p></div>
+  <div class="svc reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h10"/></svg></div><h3>Acabamento</h3><p>Pezinho e contorno para manter o corte sempre em dia.</p></div>
+ </div>
+ <div class="center"><a class="btn btn-r" href="https://wa.me/5531985643321?text=Ol%C3%A1%2C%20Cothy!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>Ver horários disponíveis</a></div>
+</div></section>
+<div class="pole"></div>
+
+<section class="light"><div class="wrap">
+ <div class="title reveal"><span class="script">por que escolher</span><h2>O Salão Company</h2></div>
+ <div class="why">
+  <div class="reveal"><b>01</b><h3>Experiência</h3><p>30 anos de profissão e clientes que voltam há décadas.</p></div>
+  <div class="reveal"><b>02</b><h3>Atendimento</h3><p>Cada cliente é atendido pelo próprio Cothy, com atenção aos detalhes.</p></div>
+  <div class="reveal"><b>03</b><h3>Horário marcado</h3><p>Agende pelo WhatsApp e seja atendido sem espera.</p></div>
+  <div class="reveal"><b>04</b><h3>Pertinho de você</h3><p>No coração do Salgado Filho, fácil de chegar.</p></div>
+ </div>
+</div></section>
+
+<section class="dark" id="local"><div class="wrap">
+ <div class="title reveal"><span class="script">venha nos visitar</span><h2>Onde estamos</h2></div>
+ <div class="local">
+  <div class="info reveal">
+   <div class="row"><div class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><div><small>Endereço</small><strong>Rua Guiricema, 83</strong>Salgado Filho · Belo Horizonte/MG · 30550-740</div></div>
+   <div class="row"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg></div><div><small>WhatsApp</small><strong><a href="https://wa.me/5531985643321?text=Ol%C3%A1%2C%20Cothy!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">(31) 98564-3321</a></strong>Agendamentos e dúvidas</div></div>
+   <div class="row"><div class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div><div><small>Telefone fixo</small><strong>(31) 3374-3456</strong>Ligue se preferir</div></div>
+  </div>
+  <div class="mapcard reveal">
+   <div class="grid-bg"></div>
+   <div class="road" style="left:0;right:0;top:46%;height:16px"></div>
+   <div class="road" style="top:0;bottom:0;left:30%;width:14px;transform:skewX(-12deg)"></div>
+   <div class="road" style="top:0;bottom:0;left:72%;width:10px"></div>
+   <div class="pin"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div>
+   <h3>Rua Guiricema, 83<br>Salgado Filho</h3>
+   <a class="btn btn-r" href="https://www.google.com/maps/search/?api=1&query=Rua+Guiricema+83+Salgado+Filho+Belo+Horizonte+MG" target="_blank" rel="noopener">Abrir no Google Maps</a>
+  </div>
+ </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+ <h2>Agenda aberta</h2>
+ <span class="script">garanta seu horário</span>
+ <p>Os horários são limitados. Chame no WhatsApp, escolha o melhor dia e deixe o resto com o Cothy.</p>
+ <a class="btn" href="https://wa.me/5531985643321?text=Ol%C3%A1%2C%20Cothy!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>Agendar agora</a>
+</div></section>
+</main>
+<div class="pole"></div>
+<footer><div class="wrap">
+ <div class="ig"><a href="https://www.instagram.com/company_salao/" target="_blank" rel="noopener">@COMPANY_SALAO</a><a href="https://www.instagram.com/cothynunes/" target="_blank" rel="noopener">@COTHYNUNES</a></div>
+ <p>Salão Company © 1996–2026 · Rua Guiricema, 83 – Salgado Filho, Belo Horizonte/MG</p>
+</div></footer>
+<a class="float" href="https://wa.me/5531985643321?text=Ol%C3%A1%2C%20Cothy!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg></a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>
